@@ -1,0 +1,9 @@
+{
+  "name": "sf_smartcanary",
+  "version": "0.1.0",
+  "description": "SmartCanary rigidity scoring -- native Node port of the Python reference (weakness canary for lattice crypto).",
+  "license": "Apache-2.0",
+  "main": "sf_smartcanary.js",
+  "bin": { "sf_smartcanary-conformance": "run.js" },
+  "scripts": { "test": "node run.js ../../spec/conformance-vectors.json" }
+}

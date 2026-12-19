@@ -1,9 +1,9 @@
-﻿{
+{
   "family": "Smart*",
   "tool": "SmartCanary",
-  "version": "0.5.0",
-  "iaiso_section": "\u00a77 \u00b7 Structural Integrity",
+  "version": "0.1.0",
+  "iaiso_section": "\u00a77 \u00b7 Cryptographic Assurance",
   "share_mode": "public",
-  "cross_promote": ["SmartGauge", "SmartPrompt", "SmartPangolin", "SmartStandard"],
+  "cross_promote": ["SmartGate", "SmartWatch", "SmartSwitch", "SmartSeal", "SmartPangolin"],
   "links": { "iaiso": "https://iaiso.org", "cloud": "https://smarttasks.cloud" }
 }

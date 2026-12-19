@@ -1,0 +1,4 @@
+{
+  "share_mode": "public",
+  "allow": ["README.md", "spec/rigidity-spec.json", "src/sf_smartcanary/scoring.py", "tests/test_scoring.py"]
+}

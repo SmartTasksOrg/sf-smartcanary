@@ -1,0 +1,9 @@
+{
+  "name": "sf_smartcanary",
+  "description": "Weakness canary for lattice cryptography (MCP stdio server).",
+  "version": "0.1.0",
+  "command": "sf_smartcanary-mcp",
+  "tools": [
+    { "name": "lattice_scan", "description": "Score a lattice basis for exploitable structure (canary, not a break)." }
+  ]
+}

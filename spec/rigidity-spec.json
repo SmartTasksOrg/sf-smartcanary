@@ -1,0 +1,27 @@
+{
+  "name": "sf_smartcanary-rigidity",
+  "spec_version": "1.2.0",
+  "summary": "Score a reduced lattice basis for exploitable structure (deviation from rigidity).",
+  "inputs": {
+    "profile": "list of log||b*_i|| of a REDUCED basis (log-GSO profile), length n",
+    "eigenvalues": "ascending list of positive eigenvalues of the reduced basis's Gram matrix, length n"
+  },
+  "constants": {
+    "spec_version": "1.2.0",
+    "kink_scale": 0.12,
+    "b1_scale": 0.8,
+    "spike_floor": 150.0,
+    "flag_threshold": 1.0,
+    "eps": 1e-09
+  },
+  "algorithm": [
+    "fit a line to profile vs index; kink = max|residual| / max(|profile[0]-profile[-1]|, eps)",
+    "fit a line to profile[1:]; b1_out = (intercept2 - profile[0]) / max(|profile[0]-profile[-1]|, eps)  [stable; >=1.1.0]",
+    "lam = positive eigenvalues ascending; med = median(lam); spike = lam[-1]/med",
+    "r_stat = mean nearest-neighbour spacing ratio of sorted log(lam) (None if < 3 gaps)",
+    "spike_term = spike/spike_floor if spike>spike_floor else 0",
+    "weakness = max(b1_out/b1_scale, kink/kink_scale, spike_term)",
+    "flagged = weakness >= flag_threshold"
+  ],
+  "note": "A weakness canary / distinguisher, not a break. A passing score is not a proof of security."
+}
