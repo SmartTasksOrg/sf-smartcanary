@@ -1,0 +1,16 @@
+﻿{
+  "tool": "SmartCanary",
+  "package": "sf-smartcanary",
+  "version": "0.5.0",
+  "iaiso_section": "\u00a77 \u00b7 Structural Integrity",
+  "rule_prefix": "CANARY-*",
+  "conforms_to": "https://github.com/SmartTasksOrg/IAIso",
+  "cloud": "https://smarttasks.cloud",
+  "stacks_with": ["SmartGauge", "SmartPrompt"],
+  "pressure_signal": {
+    "name": "p_struct",
+    "api": "detector.measure(...).weakness -> structural_pressure",
+    "feeds": "IAIso pressure system (\u00a77 Structural Integrity)",
+    "role": "sensor, never autonomous verdict"
+  }
+}

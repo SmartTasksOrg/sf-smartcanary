@@ -1,0 +1,31 @@
+﻿[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sf-smartcanary"
+version = "0.5.0"
+description = "A lattice rigidity weakness-sniffer. A canary, not a break - a passing score is not a proof of security."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "SmartTasks Lab" }]
+keywords = ["smart", "ai", "iaiso", "smartcanary", "lattice", "pqc", "security"]
+dependencies = ["numpy>=1.23"]
+
+[project.optional-dependencies]
+fpylll = ["fpylll>=0.6"]
+
+[project.urls]
+Homepage = "https://smarttasks.cloud"
+Standard = "https://iaiso.org"
+Repository = "https://github.com/SmartTasksOrg/sf-smartcanary"
+
+[project.scripts]
+sf-smartcanary = "sf_smartcanary.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sf_smartcanary = ["data/*.json"]
