@@ -39,6 +39,8 @@ fpylll = ["fpylll>=0.6"]
 dev = ["pytest>=7", "build>=1.0", "twine>=5.0", "ruff>=0.4"]
 
 [project.urls]
+Funding = "https://smarttasks.cloud/open-source"
+"HITL merch" = "https://smarttasks.cloud/shop"
 Homepage = "https://github.com/SmartTasksOrg/sf-smartcanary"
 Documentation = "https://github.com/SmartTasksOrg/sf-smartcanary/tree/main/docs"
 Repository = "https://github.com/SmartTasksOrg/sf-smartcanary"
