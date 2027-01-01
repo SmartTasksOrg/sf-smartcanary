@@ -47,11 +47,11 @@ for the model, then pick the system above that matches your angle. Full list: [S
 <!-- /smarttasks-finder -->
 
 <!-- smarttasks-stackmap -->
-## ðŸ§± Where this fits in the stack
+## 🧱 Where this fits in the stack
 
 Position of **sf-smartcanary** in the SmartTasks / IAIso dependency graph, derived from the repos' own manifests. Full map: [dependency & link matrix](https://github.com/SmartTasksOrg/IAISO/blob/main/IAIso/DEPENDENCY_MATRIX.md).
 
-**Supporting repos it depends on (upstream):** none declared â€” this repo stands alone at the base of its chain.
+**Supporting repos it depends on (upstream):** none declared — this repo stands alone at the base of its chain.
 
 **Dependent repos that build on it (downstream):** none declared yet.
 
